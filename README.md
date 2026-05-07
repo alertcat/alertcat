@@ -6,7 +6,7 @@ Currently in Singapore, building AI agents and ML systems.
 ## Recent Work
 
 ### 2026
-- **Pond.ai Deep Funding Contest**: Currently top on leaderboard 
+- **Pond.ai Deep Funding Contest**: Currently top 1 on leaderboard 
   Methodology writeup will be released after contest end.
 - **OpenAI Parameter Golf**: PR #1945 (V22 config, val_bpb 1.05943). 
   Top 4 frontier on the 4/30 audited leaderboard out of 1920+ submissions.
